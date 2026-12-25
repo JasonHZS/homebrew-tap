@@ -1,6 +1,6 @@
 cask "pitwall" do
-  version "0.15.0"
-  sha256 "1c5fa88bff37327f3aeb5478ecc36ef1996603c9efdf69092792029522c8acd6"
+  version "0.16.0"
+  sha256 "da331ee39f72ca0bef05e86ea179468967989f27fc7d29422a2d717eca837798"
 
   url "https://github.com/JasonHZS/pitwall-collector/releases/download/v#{version}/Pitwall-#{version}.zip"
   name "Pitwall"
